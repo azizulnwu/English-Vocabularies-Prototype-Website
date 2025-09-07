@@ -1,0 +1,10 @@
+* {
+  font-family: "Poppins", sans-serif;
+}
+.font-family-bangla {
+  font-family: "Hind Siliguri", sans-serif;
+}
+.active{
+  background-color: aqua;
+  color:white
+}

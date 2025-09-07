@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Title and logo section -->
+    <title>English Janala | Best English learning Platform</title>
+    <link rel="shortcut icon" href="assets/logo.png" type="image/x-icon" />
+    <!-- Tailwind and DaisyUi -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Font awesome cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Google font popnes and hindi siliguri -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- CSS stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="">
+      <div class="navbar bg-base-100 shadow-sm flex justify-between h-2">
+        <div class="navbar-start">
+          <div class="dropdown">
+            <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-5 w-5"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h8m-8 6h16"
+                />
+              </svg>
+            </div>
+            <ul
+              tabindex="0"
+              class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-30 p-2 shadow"
+            >
+              <li><a href="#" class=""><i class="fa-solid fa-circle-question"></i>FAQ</a></li>
+            <li>
+              <a href="#" class=""><i class="fa-solid fa-book-open"></i>Learn</a>
+            </li>
+            <li><a href="#" class=""><i class="fa-solid fa-arrow-right-from-bracket"></i>Logout</a></li>
+            </ul>
+          </div>
+          <div class="flex items-center gap-1">
+            <p class="font-bold">English</p>
+            <img src="assets/logo.png" alt="logo" class="w-7">
+            <p class=".font-family-bangla">জানালা</p>
+
+            
+          </div>
+        </div>
+        <div class=" hidden lg:flex">
+          <ul class="menu menu-horizontal ">
+            <li><a href="#" class="btn btn-outline"><i class="fa-solid fa-circle-question"></i>FAQ</a></li>
+            <li>
+              <a href="#" class="btn btn-outline mx-1"><i class="fa-solid fa-book-open"></i>Learn</a>
+            </li>
+            <li><a href="#" class="btn btn-outline"><i class="fa-solid fa-arrow-right-from-bracket"></i>Logout</a></li>
+          </ul>
+        </div>
+      
+      </div>
+    </header>
+    <section  class="flex items-center justify-between w-[90%] mx-auto gap-10 flex-col-reverse md:flex-row">
+      <div class="Middle-section-right-side-div text-center md:text-left ">
+        <h1 class="font-bold text-xl">
+          <span class="text-blue-500 ">English</span> is Easy!!
+        </h1>
+        <p class=".font-family-bangla my-4 ">আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে <br> নিয়ে যাবে অন্য একটি Level এ</p>
+        <input type="text" placeholder="Enter your name" class="input input-neutral my-2" />
+        <div>
+          <input type="password" placeholder="......................" class="input input-neutral my-2" />
+        </div>
+        <button class="btn btn-primary  mx-auto md:ml-0 ">Get Started</button>
+      </div>
+      <div class="imges">
+        <img src="assets/hero-student.png" alt="" class="">
+    </section>
+    <section class="mt-2">
+      <h1 class="font-bold text-xl text-center">
+          <span class="text-blue-500 "> Frequently</span> Asked Questions
+        </h1>
+
+        <div id="level-contrainer" class="flex justify-center flex-wrap gap-5 mt-8">
+
+        </div>
+        
+    </section>
+    <section class="input-find-section  w-[90%] my-6 flex justify-center">
+<div class="join">
+  <div >
+    <label class="input validator join-item">
+      
+      <input id="input-field" type="text" placeholder="input your word" required/>
+    </label>
+    
+  </div>
+  <button id="input-field-button" class="btn btn-neutral join-item">Search</button>
+</div>
+    </section>
+       <section id="loding" class="text-center my-5 hidden">
+        <span class="loading loading-spinner loading-xl"></span>
+      </section>
+
+    <section id="load-word-contrainer" class="bg-slate-300 p-5 my-10 w-full md:w-[90%] mx-auto grid grid-cols-1 md:grid-cols-3 gap-5 ">
+    
+        <div class="bg-slate-200 p-5 text-center col-span-full space-y-2">
+        <p class="text-slate-400 font-family-bangla">আপনি এখনো কোন <span>Lesson Select</span> করেন নি।
+        </p>
+        <h2 class="text-xl font-bold font-family-bangla ">একটি <span>Lesson Select </span>করুন।</h2>
+      </div>
+      
+    </section>
+   <!-- Open the modal using ID.showModal() method -->
+  <!-- <button class="btn" onclick="my_modal_5.showModal()">open modal</button> -->
+<dialog id="my-modal" class="modal modal-bottom sm:modal-middle">
+  <div class="modal-box">
+   <div id="word-details-container" class="space-y-2">
+
+   </div>
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button class="btn bg-sky-400 hover:bg-sky-300">Close</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+    
+
+   <script src="script/index.js"></script>
+  </body>
+</html>
